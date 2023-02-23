@@ -33,12 +33,13 @@ Just kidding! No. Seriously, I am not revealing how the Mana Generator operates.
 
 ## Better Manufacturing
 _To improve the manufacturing process, modify steps 2 and 3._
-Step 2: Liquify Inert Corrupted Mana
+
+### Step 2: Liquify Inert Corrupted Mana
 Placing Inert Corrupted Mana Blocks around a Pure Daisy, then mining them when purified became very tedious! What if we could liquefy the Inert Corrupted Mana Blocks as we did to the purified blocks? Thankfully, Inert Corrupted Mana Blocks can also be liquified in a superheated Mixer and Basin to produce Corrupted Inert Liquid Mana - no more manually handling those corrupted blocks!
 
 [Image with PonderJS scene embedded with `(c:/command here)Link Here$(/c)`] 
 
-## Step 3: Purify Corrupted Fluid Mana
+### Step 3: Purify Corrupted Fluid Mana
 
 The Pure Daisy is a miracle flower! We found the Corrupted Fluid Mana is also purified via Pure Daisy to produce Inert Fluid Mana. We can easily place four liquid mana around a Pure Daisy, although, I wonder if there is a way to have eight?
 
