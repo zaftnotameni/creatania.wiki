@@ -1,6 +1,6 @@
 # Welcome to the Creatania wiki!
 
-This wiki is a work in progress for extending the in-game Botainia Lexicon. On the subsequent pages are notes and annotations used by us in this process. When completed, the finished Lexicon extension will remain.
+_**This wiki is a work in progress for extending the in-game Botainia Lexicon.**_ On the subsequent pages are notes and annotations used by us in this process. When completed, the finished Lexicon extension will remain.
 
 ## Introduction
 
