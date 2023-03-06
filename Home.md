@@ -6,7 +6,7 @@ _**This wiki is a work in progress for extending the in-game Botainia Lexicon.**
 
 [This page is the inside cover of the Botainia Lexicon extension]
 
-Creatania provides integration points with two staples of modded minecraft: Create and Botania. Creatania harnesses Create SU (Stress Units) and Botania Mana to find new solutions to old problems.
+Creatania provides integration points with two staples of modded Minecraft: Create and Botania. Creatania harnesses Create SU (Stress Units) and Botania Mana to find new solutions to old problems.
 
 ## Legend for Page Annotations
 * [Indicates notes for us]
